@@ -14,10 +14,10 @@ NOTE: If you have the Steam version of GTA SA, use the [San Andreas Downgrader](
 
 * Minimize Code::Blocks for now.
 
-* Download the [mingw-w64 compiler on SourceForge](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/8.1.0/threads-posix/sjlj/i686-8.1.0-release-posix-sjlj-rt_v6-rev0.7z/download)
+* Download the [mingw-w64 compiler on SourceForge](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/8.1.0/threads-posix/dwarf/i686-8.1.0-release-posix-dwarf-rt_v6-rev0.7z/download)
 
 * Open the downloaded 7z file with 7-Zip or WinRAR (I will be using the former), and extract or copy the **mingw32** folder directly to the **C:\ drive**<br/>
-![image](https://user-images.githubusercontent.com/36455681/229343530-2ecb5fd8-9eac-4ce4-b549-4bc5a065dd65.png)
+![image](https://user-images.githubusercontent.com/36455681/229382687-fc0c9701-8867-456e-9f65-f4e9c1cedfe1.png)
 
 * Go back to Code::Blocks and open the compiler settings window (**Settings** > **Compiler settings**)<br/>
 ![image](https://user-images.githubusercontent.com/36455681/229341381-c1104cf2-a864-4c0c-9e58-0378072f3dac.png)
