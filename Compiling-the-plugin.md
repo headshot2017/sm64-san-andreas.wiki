@@ -1,8 +1,6 @@
-# Compiling the plugin
-
 NOTE: If you have the Steam version of GTA SA, use the [San Andreas Downgrader](https://gtaforums.com/topic/927016-san-andreas-downgrader/) tool to bring it to v1.0
 
-## Setting up Code::Blocks and mingw-w64
+# Setting up Code::Blocks and mingw-w64
 * First, go to the [Code::Blocks download page on FossHUB](https://www.fosshub.com/Code-Blocks.html) and select the 32-bit version:<br/>
 ![image](https://user-images.githubusercontent.com/36455681/229340635-36ee74b5-2d06-45b3-8d30-ff94a4032815.png)
 
@@ -30,7 +28,7 @@ NOTE: If you have the Steam version of GTA SA, use the [San Andreas Downgrader](
 
 * Click OK. Code::Blocks and the mingw-w64 compiler are now set up. Close Code::Blocks for now
 
-## Downloading plugin-sdk
+# Downloading plugin-sdk
 
 * Go to [plugin-sdk's GitHub page](http://github.com/DK22Pac/plugin-sdk)
 * Click the green "Code" button and Download ZIP<br/>
@@ -55,6 +53,8 @@ NOTE: If you have the Steam version of GTA SA, use the [San Andreas Downgrader](
   * If Code::Blocks asked you if you want to associate file types and selected yes, you can open the plugin workspace file by double-clicking it
 * On the "Projects" pane in the left, make sure **plugin_sa** is selected by double-clicking it:<br/>
 ![image](https://user-images.githubusercontent.com/36455681/229342833-708ca8b6-fba5-46fe-ae23-b8368a0f4ea0.png)
+* Click the "+" icon on plugin_sa, "Resources", "shared", right-click "plugin.rc" and remove it from project. This file will not compile under mingw-w64 so we don't need it
+![image](https://user-images.githubusercontent.com/36455681/229370395-ca229969-311e-4022-9070-84ab91643dae.png)
 * For the build target. make sure "Release" is selected instead of "zDebug":<br/>
 ![image](https://user-images.githubusercontent.com/36455681/229342880-baf6cd6c-ab49-494d-b04e-1e3183070624.png)
 * Click the gear icon on the left, or press CTRL+F9 to start building plugin_sa<br/>
@@ -66,7 +66,7 @@ NOTE: If you have the Steam version of GTA SA, use the [San Andreas Downgrader](
 
 * plugin-sdk for GTA SA is now compiled! For the final phase we move on to sm64-san-andreas.
 
-## Downloading sm64-san-andreas
+# Downloading sm64-san-andreas
 * Go to [this mod's GitHub page](http://github.com/headshot2017/sm64-san-andreas)
 * Click the green "Code" button and Download ZIP
 * Open the ZIP and extract the sm64-san-andreas-master folder anywhere. Does not need to be directly in the C:\ drive
