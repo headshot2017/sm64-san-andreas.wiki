@@ -3,6 +3,8 @@ NOTE: If you have the Steam version of GTA SA, use the [San Andreas Downgrader](
 **NOTE 2: You can download an already-compiled build of the plugin and save yourself the hassle of compiling it!<br/>
 This requires you to be logged in to a GitHub account.**
 
+# Downloading a pre-compiled build
+
 * Go to the [Actions](https://github.com/headshot2017/sm64-san-andreas/actions) page
 * Click the first item that appears in the "workflow runs" list
 * Scroll down to "Artifacts" and click "sm64-san-andreas-release"
