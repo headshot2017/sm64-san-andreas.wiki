@@ -1,5 +1,18 @@
 NOTE: If you have the Steam version of GTA SA, use the [San Andreas Downgrader](https://gtaforums.com/topic/927016-san-andreas-downgrader/) tool to bring it to v1.0
 
+**NOTE 2: You can download an already-compiled build of the plugin and save yourself the hassle of compiling it!<br/>
+This requires you to be logged in to a GitHub account.**
+
+* Go to the [Actions](https://github.com/headshot2017/sm64-san-andreas/actions) page
+* Click the first item that appears in the "workflow runs" list
+* Scroll down to "Artifacts" and click "sm64-san-andreas-release"
+* Extract the zip's contents to your GTA SA "scripts" folder.
+* Place the ROM on the GTA SA folder where gta_sa.exe is, and make sure the file name of the ROM is `sm64.us` (OR `sm64.us.z64` if you have file extensions enabled)
+
+If you can't click the release artifact, make sure you're logged in.
+
+If you still wish to compile the plugin yourself, read on.
+
 # Setting up Code::Blocks and mingw-w64
 * First, go to the [Code::Blocks download page on FossHUB](https://www.fosshub.com/Code-Blocks.html) and select the 32-bit version:<br/>
 ![image](https://user-images.githubusercontent.com/36455681/229340635-36ee74b5-2d06-45b3-8d30-ff94a4032815.png)
