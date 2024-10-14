@@ -29,7 +29,7 @@ If you still wish to compile the plugin yourself, read on.
 
 * Minimize Code::Blocks for now.
 
-* Download the [mingw-w64 compiler on SourceForge](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/8.1.0/threads-posix/dwarf/i686-8.1.0-release-posix-dwarf-rt_v6-rev0.7z/download)
+* Download the latest version of the [mingw-w64 compiler on GitHub](https://github.com/niXman/mingw-builds-binaries/releases). **SELECT THE FILE THAT SAYS "i686-(version)-release-posix-dwarf-msvcrt"**
 
 * Open the downloaded 7z file with 7-Zip or WinRAR (I will be using the former), and extract or copy the **mingw32** folder directly to the **C:\ drive**<br/>
 ![image](https://user-images.githubusercontent.com/36455681/229382687-fc0c9701-8867-456e-9f65-f4e9c1cedfe1.png)
@@ -45,18 +45,16 @@ If you still wish to compile the plugin yourself, read on.
 
 # Downloading plugin-sdk
 
-* Go to [plugin-sdk's GitHub page](http://github.com/DK22Pac/plugin-sdk)
+* Go to this GitHub fork of [plugin-sdk](http://github.com/headshot2017/plugin-sdk)
 * Click the green "Code" button and Download ZIP<br/>
 ![image](https://user-images.githubusercontent.com/36455681/229341830-9e8a9499-ad20-49ff-9956-aaaf0a434b33.png)
 * Open the zip, and extract or copy **plugin-sdk-master** to the **C:\ drive** as well, just like with mingw-w64
 * Go inside the newly extracted **C:\plugin-sdk-master**
-  * To create the Code::Blocks Plugin-SDK workspace, replace tools\premake\premake5.exe with [this version](https://github.com/DK22Pac/plugin-sdk/raw/cc130098120f45de0f62f34681555d7184719263/tools/premake/premake5.exe), otherwise it won't work
-  * Also [download this](https://cdn.discordapp.com/attachments/710557654992551936/1092008531047227422/shared.zip) zip file and extract inside the C:\plugin-sdk-master folder so that plugin-sdk can compile without errors on mingw-w64
 * Open the "installer-launcher" program
 
 ![image](https://user-images.githubusercontent.com/36455681/229342047-98588c91-9472-403a-a9e0-6826169bc42c.png)
 * On "Setup Plugin-SDK environment variables", change the first two: **Plugin-SDK folder**, and **GTA San Andreas** folder. Use the "..." button to navigate to their locations
-  * **Plugin-SDK folder**: The folder where you extracted plugin-sdk.
+  * **Plugin-SDK folder**: The folder where you extracted plugin-sdk. C:\plugin-sdk-master
   * **GTA San Andreas folder**: The folder where you installed GTA San Andreas. In case of Steam version it should be inside here: `C:\Program Files (x86)\Steam\steamapps\common`
   * Make sure to click the "Set" buttons afterwards
 
