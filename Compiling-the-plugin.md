@@ -64,7 +64,18 @@ If you still wish to compile the plugin yourself, read on.
 
 * Re-open Code::Blocks, click "Open an existing project", then navigate to **C:\plugin-sdk-master**, and open the `plugin.workspace` file.
   * If Code::Blocks asked you if you want to associate file types and selected yes, you can open the plugin workspace file by double-clicking it
-* On the "Projects" pane in the left, make sure **plugin_sa** is selected by double-clicking it:<br/>
+
+* On the "Projects" pane in the left, right click **plugin_sa** and select **Build options...**<br/>
+![image](https://github.com/user-attachments/assets/8e961b6e-2435-492a-aec8-378dfcc0fd24)
+* For "Release" and "Debug", disable all the "Have g++ follow the C++ language standard" checkboxes if any are checked:<br/>
+![image](https://github.com/user-attachments/assets/f88cf6b2-517e-4324-9213-6f211bd9c7f2)
+* Next, while still on the Project build options window, click "plugin_sa" on the top left.
+  * If you get a message asking if you want to apply changes, click Yes
+* Go to "Other compiler options" and write `-std=gnu++23`<br/>
+![image](https://github.com/user-attachments/assets/61b2e61b-e866-4d3d-8acc-cdfd92e814ef)
+* Now click OK at the bottom of the Project build options window to save all these changes
+
+* Returning to the "Projects" pane in the left, make sure **plugin_sa** is selected by double-clicking it:<br/>
 ![image](https://user-images.githubusercontent.com/36455681/229342833-708ca8b6-fba5-46fe-ae23-b8368a0f4ea0.png)
 * Click the "+" icon on plugin_sa, "Resources", "shared", right-click "plugin.rc" and remove it from project. This file will not compile under mingw-w64 so we don't need it<br/>
 ![image](https://user-images.githubusercontent.com/36455681/229370395-ca229969-311e-4022-9070-84ab91643dae.png)
