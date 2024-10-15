@@ -52,7 +52,7 @@ If you still wish to compile the plugin yourself, read on.
 * Go inside the newly extracted **C:\plugin-sdk-master**
 * Open the "installer-launcher" program
 
-![image](https://user-images.githubusercontent.com/36455681/229342047-98588c91-9472-403a-a9e0-6826169bc42c.png)
+![image](https://github.com/user-attachments/assets/10c80db1-1dc3-4e36-9a54-5c4e412a56f3)
 * On "Setup Plugin-SDK environment variables", change the first two: **Plugin-SDK folder**, and **GTA San Andreas** folder. Use the "..." button to navigate to their locations
   * **Plugin-SDK folder**: The folder where you extracted plugin-sdk. C:\plugin-sdk-master
   * **GTA San Andreas folder**: The folder where you installed GTA San Andreas. In case of Steam version it should be inside here: `C:\Program Files (x86)\Steam\steamapps\common`
